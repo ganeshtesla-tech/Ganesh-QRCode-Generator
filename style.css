@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    min-height: 100vh;/*this is for screen minimum height*/
+    background: linear-gradient(135deg,#667eea 0%,#764ba2 100%);/*135 degree from left to right color can gradually increases*/
+    display: flex;
+    justify-content: center;/*elements are automatically arranged in row and column wise direction correctly.*/
+    align-items: center;
+}
+.container{
+    background: white;
+    padding: 2rem;/*1 rem = 16px*/
+    border-radius: 1rem;
+    box-shadow: 0 0 20px rgba(0, 0,0, 0.1);
+    width: 90%;
+    min-width: 700px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+.input-section{
+    display: flex;
+    gap: 1rem;/*this is used for make 1 rem gap between two elements*/
+    margin-bottom: 1.5rem;
+}
+input{
+    flex: 1;/*this is used to occupy the full space of the particular container*/
+    padding: 0.8rem;
+    outline: none;
+    border: 2px solid #ddd;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+input:focus{
+    border-color: #667eea;
+}
+button{
+    padding: 0.8rem 1.5rem;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;/*if you move cursor to this button it will changed to hand symbol i.e pointing to that button*/
+    font-size: 1rem;
+    transition: background 0.5s ease;/*this is used for animation purpose ease is a animation for 0.5seconds*/
+}
+button:hover{
+    background: #764ba2;
+}
+.qr-section{
+    display: flex;
+    flex-direction: column;/*this element is used for align items one by one like columnwise*/
+    align-items: center;
+    gap: 1rem;
+}
+#qrcode{
+    padding: 1rem;
+    background: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+#download-btn{
+    width: 100%;
+    margin-top: 1rem;
+}
